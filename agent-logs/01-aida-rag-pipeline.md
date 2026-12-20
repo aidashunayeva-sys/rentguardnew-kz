@@ -1,4 +1,4 @@
-\# Session 1: RAG pipeline (Aida)
+# Session 1: RAG pipeline (Aida)
 
 Date: 20-21 Dec 2026
 
@@ -10,7 +10,8 @@ Note: copied from the chat; screenshots are not included.
 
 
 
-\---Final Project: full requirements Final Project: full requirements This page replaces the written final exam (the «Емтихан/Экзамен» group, 40% of the course grade, 100 points). If anything here conflicts with the announcement, this page is c
+\---
+Final Project: full requirements Final Project: full requirements This page replaces the written final exam (the «Емтихан/Экзамен» group, 40% of the course grade, 100 points). If anything here conflicts with the announcement, this page is c
 
 Pasted · 105 lines
 
