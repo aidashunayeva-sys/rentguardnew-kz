@@ -129,6 +129,8 @@ class ChatAPI:
             raise LLMError(f"Unexpected API answer: {str(data)[:300]}") from e
         if not content:
             raise LLMError("The model returned an empty answer.")
+        if "{" not in content:  # not JSON at all: do not cache it, or every rerun returns the same garbage
+            return content
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"model": self.model, "content": content}, ensure_ascii=False), encoding="utf-8")
         return content
