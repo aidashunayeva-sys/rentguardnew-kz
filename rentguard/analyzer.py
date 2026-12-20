@@ -100,12 +100,14 @@ class Report:
 
 # ---------------------------------------------------------------- helpers
 _ARTICLE_NO = re.compile(r"\d+(?:-\d+)?")
+_AFTER_ART = re.compile(r"(?:ст\.?|стать[яиьею]|art\.?|article)\s*(\d+(?:-\d+)?)", re.IGNORECASE)
 
 
 def normalize_article(raw) -> str | None:
-    """'ст. 546 ГК РК' -> '546', 'Article 338-6' -> '338-6', 'no number' -> None."""
-    m = _ARTICLE_NO.search(str(raw))
-    return m.group(0) if m else None
+    """'ст. 546 ГК РК' -> '546', 'п. 3 ст. 546' -> '546', 'Article 338-6' -> '338-6', 'no number' -> None.
+    The number after "ст."/"Article" wins; otherwise the first number (the model was asked for numbers only)."""
+    m = _AFTER_ART.search(str(raw)) or _ARTICLE_NO.search(str(raw))
+    return (m.group(1) if m.re is _AFTER_ART else m.group(0)) if m else None
 
 
 def extract_json(answer: str) -> dict | None:
@@ -144,7 +146,9 @@ class Analyzer:
                 best[a.article] = max(score, best.get(a.article, 0.0))
         firsts = list(dict.fromkeys(ids[0] for ids in per_clause.values() if ids))
         rest = [n for n in sorted(best, key=best.get, reverse=True) if n not in firsts]
-        chosen = (firsts + rest)[:MAX_CONTEXT_ARTICLES]
+        # The best article of EVERY clause is always kept, even if that is more than MAX_CONTEXT_ARTICLES
+        # (the corpus has only 37 articles, so the prompt stays small). Only the "rest" is cut.
+        chosen = firsts + rest[:max(0, MAX_CONTEXT_ARTICLES - len(firsts))]
         return per_clause, [self.index[n] for n in chosen]
 
     # ---- step 2: prompt

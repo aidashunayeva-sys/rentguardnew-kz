@@ -202,3 +202,22 @@ def test_cache_key_depends_on_reasoning_effort(monkeypatch):
     monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "low")
     b = ChatAPI(model="m", api_key="k")._cache_path("s", "u")
     assert a != b
+
+
+# ---------------- regressions found on 21 Dec ----------------
+@pytest.mark.parametrize("raw, num", [("546", "546"), ("ст. 546", "546"), ("п. 3 ст. 546", "546"),
+                                      ("Статья 338-6 ГК", "338-6"), ("546 п.3", "546"), ("нет номера", None)])
+def test_normalize_article(raw, num):
+    assert normalize_article(raw) == num
+
+
+def test_long_contract_keeps_best_article_of_every_clause():
+    from rentguard.splitter import Clause
+    texts = ["депозит не возвращается", "повышать плату", "штраф 10%", "капитальный ремонт", "выселить за 1 день",
+             "входить без предупреждения", "отказ от суда", "досрочный выезд", "улучшения квартиры",
+             "субаренда запрещена", "недостатки квартиры", "возврат при износе", "преимущественное право продлить",
+             "продажа квартиры новому собственнику", "форма договора письменная"]
+    clauses = [Clause(str(i), t) for i, t in enumerate(texts)]
+    per_clause, context = Analyzer(FakeLLM("{}")).retrieve(clauses)
+    ids = {a.article for a in context}
+    assert all(arts[0] in ids for arts in per_clause.values() if arts)
