@@ -41,6 +41,7 @@ class ChatAPI:
         api_key: str | None = None,
         use_cache: bool = True,
         min_interval_s: float = 3.5,  # free OpenRouter models: 20 requests per minute
+        total_timeout_s: int | None = None,  # limit for one whole request, default 300 s
     ):
         try:  # read .env if python-dotenv is installed
             from dotenv import load_dotenv
@@ -55,8 +56,31 @@ class ChatAPI:
         self.api_key = api_key or os.getenv("OPENROUTER_API_KEY", "")
         self.use_cache = use_cache
         self.min_interval_s = min_interval_s
+        self.total_timeout_s = total_timeout_s or int(os.getenv("RENTGUARD_TIMEOUT_S", "300"))
         self._last_call = 0.0
         self.name = self.model
+
+    def _post(self, url: str, headers: dict, body: dict) -> requests.Response:
+        """POST with a limit on the WHOLE request, not only on each read.
+
+        While a model is "thinking", OpenRouter keeps the connection alive by sending empty
+        bytes. A normal requests timeout restarts on every byte, so the call could hang for
+        half an hour (this happened on 21 Dec, see DECISIONS.md). We read the answer in chunks
+        and stop when total_timeout_s has passed.
+        """
+        start = time.time()
+        resp = requests.post(url, headers=headers, json=body, timeout=(15, 60), stream=True)
+        chunks = []
+        for chunk in resp.iter_content(chunk_size=4096):
+            chunks.append(chunk)
+            if time.time() - start > self.total_timeout_s:
+                resp.close()
+                raise LLMError(
+                    f"The model did not answer within {self.total_timeout_s // 60} minutes. "
+                    "Free models are sometimes overloaded: try again later or set another RENTGUARD_MODEL."
+                )
+        resp._content = b"".join(chunks)  # so resp.json() and resp.text work as usual
+        return resp
 
     def _cache_path(self, system: str, user: str) -> Path:
         key = hashlib.sha256(json.dumps([self.model, system, user]).encode()).hexdigest()[:32]
@@ -81,7 +105,7 @@ class ChatAPI:
         for attempt in range(3):
             self._last_call = time.time()
             try:
-                resp = requests.post(f"{self.base_url}/chat/completions", headers=headers, json=body, timeout=180)
+                resp = self._post(f"{self.base_url}/chat/completions", headers, body)
             except requests.RequestException as e:  # no internet, timeout, connection dropped
                 raise LLMError(f"Network problem while calling the model: {type(e).__name__}") from e
             if resp.status_code == 429 and attempt < 2:  # rate limited: wait and retry

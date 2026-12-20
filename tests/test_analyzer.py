@@ -118,3 +118,55 @@ def test_network_error_becomes_llm_error(monkeypatch):
     llm = ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0)
     with pytest.raises(LLMError, match="Network problem"):
         llm.complete("s", "u")
+
+
+class _SlowResponse:
+    """Imitates a server that keeps sending empty bytes and never finishes."""
+    status_code = 200
+
+    def iter_content(self, chunk_size):
+        while True:
+            yield b" "
+
+    def close(self):
+        pass
+
+
+def test_whole_request_has_a_time_limit(monkeypatch):
+    import requests
+
+    from rentguard import llm as llm_mod
+    from rentguard.llm import ChatAPI, LLMError
+
+    monkeypatch.setattr(requests, "post", lambda *a, **k: _SlowResponse())
+    clock = iter(range(0, 10_000, 50))  # every call to time.time() moves 50 s forward
+    monkeypatch.setattr(llm_mod.time, "time", lambda: next(clock))
+    api = ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0, total_timeout_s=300)
+    with pytest.raises(LLMError, match="did not answer within 5 minutes"):
+        api.complete("s", "u")
+
+
+def test_post_returns_normal_json(monkeypatch):
+    import json as _json
+
+    import requests
+
+    from rentguard.llm import ChatAPI
+
+    class _Ok:
+        status_code = 200
+
+        def iter_content(self, chunk_size):
+            yield _json.dumps({"choices": [{"message": {"content": "hi"}}]}).encode()
+
+    real = requests.Response
+    monkeypatch.setattr(requests, "post", lambda *a, **k: _wrap(real, _Ok()))
+    api = ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0)
+    assert api.complete("s", "u") == "hi"
+
+
+def _wrap(real_cls, fake):
+    r = real_cls()
+    r.status_code = 200
+    r.iter_content = fake.iter_content
+    return r

@@ -60,3 +60,11 @@ output on the screen it looked frozen, so the run was stopped with Ctrl+C and Py
 Fix: the CLI now prints "Asking <model>... please wait", network errors and Ctrl+C give a short message.
 Consequence for the demo: run the demo contract before the defense so the answer is in `.cache/llm/`,
 and record the backup video.
+
+## 10. Agent mistake: the timeout did not limit the whole request (Aida, 21 Dec)
+The baseline run with `z-ai/glm-5.3:free` hung for more than 30 minutes. Reason: `requests` timeout=180 limits the
+wait for each piece of data, and OpenRouter sends empty keep-alive bytes while a reasoning model thinks, so the
+timer kept restarting. Fix: `ChatAPI._post` reads the answer in chunks and stops after 300 s in total
+(`RENTGUARD_TIMEOUT_S`), with a clear error. Test: `test_whole_request_has_a_time_limit`.
+Rule for the evaluation: RAG and baseline must use the SAME model, otherwise the comparison is unfair.
+If we change the model, we rerun both modes.
