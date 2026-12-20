@@ -13,7 +13,12 @@ from dataclasses import dataclass
 # optionally preceded by "п." or "пункт". Section headings such as "1. ПРЕДМЕТ ДОГОВОРА"
 # (all capitals, short) are skipped.
 _CLAUSE_START = re.compile(
-    r"^\s*(?:п\.|пункт|clause)?\s*(\d+(?:\.\d+)*)[.)]?\s+(?=\S)", re.IGNORECASE | re.MULTILINE
+    r"^[ \t]*(?:"
+    r"(?:п\.|пункт|clause)\s*(\d+(?:\.\d+)*)[.)]?"  # п. 3 / пункт 2. / п. 1)
+    r"|(\d+(?:\.\d+)+)\.?"                          # 2.1 / 2.1. / 3.1.2
+    r"|(\d+)\."                                       # 4.  (a bare "180 000" or "1)" is NOT a clause)
+    r")[ \t]+(?=\S)",
+    re.IGNORECASE | re.MULTILINE,
 )
 
 
@@ -38,7 +43,7 @@ def split_clauses(contract: str) -> list[Clause]:
             body = " ".join(contract[m.end():end].split())
             if not body or _is_heading(body):
                 continue
-            clauses.append(Clause(id=m.group(1), text=body))
+            clauses.append(Clause(id=next(g for g in m.groups() if g), text=body))
     if not clauses:  # no numbering: one clause per paragraph
         paras = [" ".join(p.split()) for p in re.split(r"\n\s*\n", contract) if p.strip()]
         clauses = [Clause(id=str(i + 1), text=p) for i, p in enumerate(paras)]

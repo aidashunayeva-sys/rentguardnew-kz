@@ -31,8 +31,9 @@ def tokenize(text: str) -> list[str]:
 
 # Contracts use everyday words, the Civil Code uses legal terms. When a query contains
 # an everyday word (left, matched by stem prefix), we add the legal terms (right).
-# See DECISIONS.md: this raised retrieval hit@3 on our dataset, but we wrote both the
-# dataset and this list, so the gain may be optimistic on real contracts.
+# See DECISIONS.md No. 2. We wrote both this list and our test contracts, so any gain may be
+# optimistic on real contracts. Its effect on retrieval (hit@3) is not measured yet.
+# Keys are matched at the start of a word only (DECISIONS.md No. 12).
 QUERY_EXPANSION = {
     "депозит": "обеспечительная плата задаток возврат",
     "гарантийн": "обеспечительная плата гарантийный взнос",
@@ -44,7 +45,7 @@ QUERY_EXPANSION = {
     "выселит": "расторжение отказаться от договора предупредив",
     "освободит": "расторжение отказаться от договора",
     "ключ": "владение пользование защита прав нанимателя",
-    "входит": "владение пользование защита прав нанимателя",
+    "входить": "владение пользование защита прав нанимателя",
     "посещат": "владение пользование защита прав нанимателя",
     "штраф": "неустойка уменьшение неустойки чрезмерно",
     "суд": "защита прав добросовестно исключена договором",
@@ -62,7 +63,9 @@ QUERY_EXPANSION = {
 
 def expand_query(text: str) -> str:
     low = text.lower()
-    extra = [terms for key, terms in QUERY_EXPANSION.items() if key in low]
+    # A key must start a word: "ключ" must not match inside "заключен" or "исключает".
+    extra = [terms for key, terms in QUERY_EXPANSION.items()
+             if re.search(r"(?<![а-яёa-z])" + re.escape(key), low)]
     return text + " " + " ".join(extra)
 
 

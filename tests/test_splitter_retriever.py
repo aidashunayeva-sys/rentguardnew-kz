@@ -85,3 +85,19 @@ def test_rent_increase_reaches_article_546():
     # regression: this clause used to retrieve only Art. 273/401/404 (see DECISIONS.md)
     q = "Наймодатель вправе в одностороннем порядке повышать плату в любое время, уведомив за 3 дня."
     assert "546" in [a.article for a, _ in Retriever(load_corpus()).search(q, k=3)]
+
+
+# ---------------- regressions found on 21 Dec ----------------
+def test_expansion_key_must_start_a_word():
+    # "ключ" (keys) used to match inside "заключен" and "исключает"
+    assert expand_query("Договор заключен на 11 месяцев") == "Договор заключен на 11 месяцев "
+    assert expand_query("Сторона исключает ответственность") == "Сторона исключает ответственность "
+    assert "владение" in expand_query("У наймодателя есть ключ от квартиры")
+
+
+def test_splitter_number_at_line_start_inside_a_clause():
+    text = "2.1. Плата за наем составляет\n180 000 тенге в месяц.\n2.2. Наниматель обязан:\n1) платить;\n2) не курить."
+    clauses = split_clauses(text)
+    assert [c.id for c in clauses] == ["2.1", "2.2"]
+    assert clauses[0].text == "Плата за наем составляет 180 000 тенге в месяц."
+    assert "1) платить; 2) не курить." in clauses[1].text  # sub-items stay inside their clause
