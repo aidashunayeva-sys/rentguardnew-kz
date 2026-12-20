@@ -40,3 +40,15 @@ regression test `test_rent_increase_reaches_article_546`.
 The first test file imported `eval/`, which did not exist yet, so `pytest` failed completely.
 Now: `test_splitter_retriever.py` (Aida), `test_analyzer.py` (pipeline), `test_eval.py` (Aruzhan;
 skipped until `eval/run_eval.py` exists).
+
+## 8. Corpus checked against adilet.zan.kz (Aida, 21 Dec)
+adilet.zan.kz loads the text with JavaScript, so a plain download gives an empty page; the check was done in a
+browser. Method: for each article, search the official page (Ctrl+F) for a phrase from our corpus and compare
+the whole paragraph word by word.
+Checked, identical to the official text: Art. 545 p.2, 546 p.3, 552 p.1, 561 p.1 (Special Part, K990000409_);
+Art. 8, 297, 338-6 p.1-2 (General Part, K940001000_).
+Note 1: the Law of 11.06.2026 No. 306-VIII (in force 01.07.2026) replaced "законодательными актами" with "законами"
+everywhere in the General Part. Our General Part articles already use the new wording.
+Note 2: some articles are included only partly, with the paragraphs that matter for housing leases
+(for example Art. 8 without p.2 and p.7, Art. 544 without p.2). This is on purpose: shorter context, fewer tokens.
+Still to check by hand: the remaining Special Part articles (540-563).
