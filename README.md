@@ -56,6 +56,26 @@ Tests use a fake LLM and need no key and no network.
 ## Evaluation
 _To be completed: `python -m eval.run_eval`, dataset of 15 labelled contracts, results table (RAG vs baseline)._
 
+### First result: one sample contract (21 Dec 2026)
+`examples/sample_lease.txt`, 12 clauses, 8 of them risky (written by us). Model `z-ai/glm-5.3:free`,
+`RENTGUARD_REASONING_EFFORT=low`, the same model and settings in both modes. Full outputs: `examples/results/`.
+
+| | RAG | Baseline (no legal context) |
+|---|---|---|
+| Risky clauses found | 8 / 8 | 8 / 8 |
+| False alarms (normal clauses flagged) | 0 | 0 |
+| Citations | 13 | 15 |
+| Citations not in our Civil Code corpus | **0** | **11** (73%) |
+
+What it shows: without retrieval the model still *finds* the bad clauses, but it cites the wrong law. It gives
+Art. 610, 611, 616, 617 for rent, eviction and repairs. In the Civil Code of Kazakhstan the lease articles are
+540-563; these numbers look like lease articles of another country's civil code. It also cites Art. 546 (rent
+payment) for the deposit, landlord entry and repairs. With RAG every citation is one of the retrieved articles.
+
+Limits: one contract, written by us, so this is a demo, not proof. "Not in corpus" means "not one of our 37
+articles", not always "does not exist" (e.g. Art. 9 exists but is not in the corpus). Risk levels differ between
+runs (clause 2.2 was MEDIUM in an earlier run, HIGH here). The 15-contract evaluation is the real measurement.
+
 ## Third-party components
 - Civil Code of the Republic of Kazakhstan, official text: https://adilet.zan.kz
 - rank-bm25 (Apache-2.0), snowballstemmer (BSD), requests, python-dotenv, streamlit, pytest.
