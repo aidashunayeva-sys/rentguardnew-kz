@@ -1,0 +1,318 @@
+{
+ "plain_bm25": {
+  "query_expansion": false,
+  "risky_clauses": 62,
+  "hit@1": 0.565,
+  "hit@3": 0.661,
+  "hit@5": 0.742,
+  "misses_at_3": [
+   {
+    "contract": "c03",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c03",
+    "clause": "10",
+    "variant": "no_tenant_termination",
+    "gold": [
+     "556",
+     "548",
+     "401",
+     "389"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "540"
+    ]
+   },
+   {
+    "contract": "c03",
+    "clause": "14",
+    "variant": "waive_court",
+    "gold": [
+     "8",
+     "389"
+    ],
+    "retrieved_top3": [
+     "404",
+     "401",
+     "558"
+    ]
+   },
+   {
+    "contract": "c05",
+    "clause": "5",
+    "variant": "deposit_nonrefundable",
+    "gold": [
+     "338-6",
+     "338-5",
+     "389",
+     "8"
+    ],
+    "retrieved_top3": [
+     "561",
+     "559",
+     "337"
+    ]
+   },
+   {
+    "contract": "c05",
+    "clause": "15",
+    "variant": "waive_court",
+    "gold": [
+     "8",
+     "389"
+    ],
+    "retrieved_top3": [
+     "404",
+     "401",
+     "558"
+    ]
+   },
+   {
+    "contract": "c06",
+    "clause": "15",
+    "variant": "waive_court",
+    "gold": [
+     "8",
+     "389"
+    ],
+    "retrieved_top3": [
+     "404",
+     "401",
+     "558"
+    ]
+   },
+   {
+    "contract": "c07",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c08",
+    "clause": "7",
+    "variant": "landlord_entry",
+    "gold": [
+     "540",
+     "563"
+    ],
+    "retrieved_top3": [
+     "556",
+     "558",
+     "561"
+    ]
+   },
+   {
+    "contract": "c09",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c09",
+    "clause": "11",
+    "variant": "no_tenant_termination",
+    "gold": [
+     "556",
+     "548",
+     "401",
+     "389"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "540"
+    ]
+   },
+   {
+    "contract": "c11",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c11",
+    "clause": "6",
+    "variant": "landlord_entry",
+    "gold": [
+     "540",
+     "563"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "555"
+    ]
+   },
+   {
+    "contract": "c11",
+    "clause": "9",
+    "variant": "no_tenant_termination",
+    "gold": [
+     "556",
+     "548",
+     "401",
+     "389"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "540"
+    ]
+   },
+   {
+    "contract": "c12",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c12",
+    "clause": "6",
+    "variant": "landlord_entry",
+    "gold": [
+     "540",
+     "563"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "555"
+    ]
+   },
+   {
+    "contract": "c13",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "557"
+    ]
+   },
+   {
+    "contract": "c13",
+    "clause": "4",
+    "variant": "deposit_forfeit_early",
+    "gold": [
+     "338-6",
+     "297",
+     "293",
+     "389"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "548"
+    ]
+   },
+   {
+    "contract": "c13",
+    "clause": "11",
+    "variant": "waive_court",
+    "gold": [
+     "8",
+     "389"
+    ],
+    "retrieved_top3": [
+     "404",
+     "401",
+     "558"
+    ]
+   },
+   {
+    "contract": "c14",
+    "clause": "5",
+    "variant": "deposit_nonrefundable",
+    "gold": [
+     "338-6",
+     "338-5",
+     "389",
+     "8"
+    ],
+    "retrieved_top3": [
+     "561",
+     "296",
+     "272"
+    ]
+   },
+   {
+    "contract": "c14",
+    "clause": "7",
+    "variant": "landlord_entry",
+    "gold": [
+     "540",
+     "563"
+    ],
+    "retrieved_top3": [
+     "558",
+     "545",
+     "555"
+    ]
+   },
+   {
+    "contract": "c15",
+    "clause": "3",
+    "variant": "prepay_six_months",
+    "gold": [
+     "546"
+    ],
+    "retrieved_top3": [
+     "338-6",
+     "552",
+     "548"
+    ]
+   }
+  ]
+ },
+ "with_expansion": {
+  "query_expansion": true,
+  "risky_clauses": 62,
+  "hit@1": 0.839,
+  "hit@3": 1.0,
+  "hit@5": 1.0,
+  "misses_at_3": []
+ }
+}
