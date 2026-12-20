@@ -3,7 +3,7 @@
 Put 3 to 5 real session exports here (transcripts, not summaries). Do not edit them, except to remove
 an API key if one appears (write "[key removed]").
 
-Planned files:
+Files (sessions 2-4 still to add):
 1. `01-initial-build.md` - the Claude session that built the first version (corpus from adilet.zan.kz,
    code, tests, retrieval evaluation). Export it from the chat.
 2. `02-aida-<topic>.md` - Aida's own session with an agent on her part (for example: ask the agent to explain

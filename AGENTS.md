@@ -14,7 +14,7 @@ Python 3.10+. Entry points: `app.py` (Streamlit), `python -m rentguard` (CLI), `
    and written in DECISIONS.md with the reason.
 4. Every LLM call goes through `rentguard/llm.py` (cache + rate limit). Free tier: 50 requests/day. Do not add
    per-clause LLM calls.
-5. Tests must pass without network: use the `FakeLLM` pattern from `tests/test_pipeline.py`.
+5. Tests must pass without network: use `FakeLLM` from `tests/conftest.py`.
 6. Run `pytest` before you say a task is done, and show the output.
 7. Keep functions small and explain non-obvious choices in a comment. Both group members must be able to
    explain every line at the defense.
