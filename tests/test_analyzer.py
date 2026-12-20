@@ -104,3 +104,17 @@ def test_context_keeps_the_best_article_of_every_clause():
     assert len(context) <= 12
     assert all(top[0] in ids for top in per_clause.values() if top)
     assert "546" in ids
+
+
+def test_network_error_becomes_llm_error(monkeypatch):
+    import requests
+
+    from rentguard.llm import ChatAPI, LLMError
+
+    def boom(*a, **k):
+        raise requests.ConnectionError("down")
+
+    monkeypatch.setattr(requests, "post", boom)
+    llm = ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0)
+    with pytest.raises(LLMError, match="Network problem"):
+        llm.complete("s", "u")

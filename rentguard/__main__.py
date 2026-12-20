@@ -23,10 +23,17 @@ def main(argv: list[str] | None = None) -> int:
 
     text = sys.stdin.read() if args.file == "-" else Path(args.file).read_text(encoding="utf-8")
     try:
-        report = Analyzer(ChatAPI()).analyze(text, mode=args.mode, lang=args.lang)
+        llm = ChatAPI()
+        # Free models can take 1-3 minutes ("thinking" models longer); say so, otherwise it looks frozen.
+        print(f"Asking {llm.name} ({args.mode} mode). This can take 1-3 minutes, please wait...",
+              file=sys.stderr, flush=True)
+        report = Analyzer(llm).analyze(text, mode=args.mode, lang=args.lang)
     except LLMError as e:
         print(f"Error: {e}", file=sys.stderr)
         return 2
+    except KeyboardInterrupt:
+        print("Stopped by the user (Ctrl+C).", file=sys.stderr)
+        return 130
 
     if args.json:
         print(json.dumps(report.to_dict(), ensure_ascii=False, indent=2))

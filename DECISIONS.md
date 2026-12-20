@@ -52,3 +52,11 @@ everywhere in the General Part. Our General Part articles already use the new wo
 Note 2: some articles are included only partly, with the paragraphs that matter for housing leases
 (for example Art. 8 without p.2 and p.7, Art. 544 without p.2). This is on purpose: shorter context, fewer tokens.
 Still to check by hand: the remaining Special Part articles (540-563).
+
+## 9. Free models are slow and sometimes unavailable (Aida, 21 Dec)
+First real run: `google/gemma-4-31b-it:free` answered 429 "temporarily rate-limited upstream" (Google AI Studio),
+three times in a row. Switched to `z-ai/glm-5.3:free`, a reasoning model: it worked but took minutes, and with no
+output on the screen it looked frozen, so the run was stopped with Ctrl+C and Python printed a long traceback.
+Fix: the CLI now prints "Asking <model>... please wait", network errors and Ctrl+C give a short message.
+Consequence for the demo: run the demo contract before the defense so the answer is in `.cache/llm/`,
+and record the backup video.

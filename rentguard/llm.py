@@ -80,7 +80,10 @@ class ChatAPI:
         }
         for attempt in range(3):
             self._last_call = time.time()
-            resp = requests.post(f"{self.base_url}/chat/completions", headers=headers, json=body, timeout=180)
+            try:
+                resp = requests.post(f"{self.base_url}/chat/completions", headers=headers, json=body, timeout=180)
+            except requests.RequestException as e:  # no internet, timeout, connection dropped
+                raise LLMError(f"Network problem while calling the model: {type(e).__name__}") from e
             if resp.status_code == 429 and attempt < 2:  # rate limited: wait and retry
                 time.sleep(20 * (attempt + 1))
                 continue
