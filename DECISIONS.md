@@ -74,3 +74,34 @@ With `z-ai/glm-5.3:free` one contract took about 7 minutes (RAG) and the baselin
 The evaluation needs 30 requests, which would take hours. Optional setting `RENTGUARD_REASONING_EFFORT=low`
 sends OpenRouter's `reasoning: {effort: low}`. Note: the effort changes the model's behaviour, so RAG and baseline
 in the evaluation must be run with the same setting.
+
+## 12. Agent mistake: query expansion matched parts of words (Aida, 21 Dec)
+`expand_query` looked for each key as a substring, so the key "ключ" (keys, landlord entry) matched inside
+"заключен" and "исключает", and "входит" matched "в плату входит интернет". "Договор заключен" is in almost every
+contract, so legal terms about landlord entry were added to unrelated clauses.
+How we noticed: a code review that ran `expand_query` on ordinary sentences.
+Fix: a key must start a word (regex `(?<![а-яёa-z])key`); the key "входит" became "входить".
+Test: `test_expansion_key_must_start_a_word`.
+
+## 13. Agent mistake: a number at the start of a line became a clause (Aida, 21 Dec)
+A clause broken over two lines, "2.1. Плата составляет / 180 000 тенге в месяц", became two clauses, "2.1" and
+"180". Sub-items "1) ... 2) ..." inside a clause also became separate clauses and lost their parent.
+Contracts copied from PDF break lines like this often.
+Fix: a clause starts only with "п./пункт N", a dotted number "2.1"/"3.1.2", or "N." A bare "180 000" or "1)"
+is not a clause start. The sample contract still splits into the same 12 clauses.
+Test: `test_splitter_number_at_line_start_inside_a_clause`.
+
+## 14. Agent mistake: "п. 3 ст. 546" was read as Art. 3 (Aida, 21 Dec)
+`normalize_article` took the first number in the citation. We ask the model for numbers only, but models do not
+always obey. Fix: the number after "ст."/"статья"/"Article" wins, otherwise the first number.
+Test: `test_normalize_article` (6 cases).
+
+## 15. Agent mistake: decision 5 did not hold for long contracts (Aida, 21 Dec)
+The fix in No. 5 put the best article of every clause first, but still cut the list at 12 articles. With 15
+clauses, 3 clauses lost their best article again. Fix: the best article of every clause is always kept; only the
+other articles are cut to 12. The corpus has 37 articles, so the prompt stays small.
+Test: `test_long_contract_keeps_best_article_of_every_clause`.
+
+## 16. Answers that are not JSON are not cached (Aida, 21 Dec)
+Every answer was cached, including broken ones, so rerunning a contract after a bad answer returned the same
+broken answer forever. Now an answer without "{" is not written to `.cache/llm/`.

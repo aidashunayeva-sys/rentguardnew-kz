@@ -18,7 +18,7 @@ contract text
 `--mode baseline` sends the same prompt without the legal context: the evaluation compares the two.
 
 Corpus: `corpus/civil_code.jsonl`, 37 articles of the Civil Code of RK copied from adilet.zan.kz
-(Special Part, Chapter 29 §1, Art. 540-563; General Part articles on penalty, deposit, security payment,
+(Special Part, Chapter 29 §1, Art. 540-563 except 554, 560 and 562, which are not in the corpus yet; General Part articles on penalty, deposit, security payment,
 adhesion contracts, change and termination of contracts). Built by `scripts/build_corpus.py`.
 
 ## Setup (clean machine)
@@ -75,6 +75,13 @@ payment) for the deposit, landlord entry and repairs. With RAG every citation is
 Limits: one contract, written by us, so this is a demo, not proof. "Not in corpus" means "not one of our 37
 articles", not always "does not exist" (e.g. Art. 9 exists but is not in the corpus). Risk levels differ between
 runs (clause 2.2 was MEDIUM in an earlier run, HIGH here). The 15-contract evaluation is the real measurement.
+
+"0 citations outside the corpus" does not mean "every citation is correct". Example: for clause 4.2 (eviction
+with 1 day notice) the RAG run cites Art. 558 (renewal of the lease), which does not fit. Whether a citation is
+the *right* article is measured only by the evaluation against hand-labelled `gold_articles`.
+
+The corpus covers the Civil Code only. Residential leases are also governed by the Law of RK "On housing
+relations", which is not in the corpus, so some housing-specific rules may be missed.
 
 ## Third-party components
 - Civil Code of the Republic of Kazakhstan, official text: https://adilet.zan.kz
