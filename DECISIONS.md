@@ -68,3 +68,9 @@ timer kept restarting. Fix: `ChatAPI._post` reads the answer in chunks and stops
 (`RENTGUARD_TIMEOUT_S`), with a clear error. Test: `test_whole_request_has_a_time_limit`.
 Rule for the evaluation: RAG and baseline must use the SAME model, otherwise the comparison is unfair.
 If we change the model, we rerun both modes.
+
+## 11. Short reasoning for the reasoning model (Aida, 21 Dec)
+With `z-ai/glm-5.3:free` one contract took about 7 minutes (RAG) and the baseline did not finish in 10 minutes.
+The evaluation needs 30 requests, which would take hours. Optional setting `RENTGUARD_REASONING_EFFORT=low`
+sends OpenRouter's `reasoning: {effort: low}`. Note: the effort changes the model's behaviour, so RAG and baseline
+in the evaluation must be run with the same setting.

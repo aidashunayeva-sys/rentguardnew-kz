@@ -170,3 +170,25 @@ def _wrap(real_cls, fake):
     r.status_code = 200
     r.iter_content = fake.iter_content
     return r
+
+
+def test_reasoning_effort_is_sent_only_when_set(monkeypatch):
+    import requests
+
+    from rentguard.llm import ChatAPI
+
+    sent = []
+
+    def fake_post(url, headers, json, **k):
+        sent.append(json)
+        r = requests.Response()
+        r.status_code = 200
+        r.iter_content = lambda chunk_size: iter([b'{"choices": [{"message": {"content": "ok"}}]}'])
+        return r
+
+    monkeypatch.setattr(requests, "post", fake_post)
+    monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "low")
+    ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0).complete("s", "u")
+    monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "")
+    ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0).complete("s", "u")
+    assert sent[0]["reasoning"] == {"effort": "low"} and "reasoning" not in sent[1]

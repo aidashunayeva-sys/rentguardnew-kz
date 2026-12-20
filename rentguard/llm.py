@@ -57,6 +57,9 @@ class ChatAPI:
         self.use_cache = use_cache
         self.min_interval_s = min_interval_s
         self.total_timeout_s = total_timeout_s or int(os.getenv("RENTGUARD_TIMEOUT_S", "300"))
+        # Reasoning models (e.g. GLM) can "think" for many minutes. OpenRouter accepts
+        # {"reasoning": {"effort": "low"}} to make the thinking short. Empty = do not send it.
+        self.reasoning_effort = os.getenv("RENTGUARD_REASONING_EFFORT", "").strip().lower()
         self._last_call = 0.0
         self.name = self.model
 
@@ -102,6 +105,8 @@ class ChatAPI:
             "temperature": 0,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         }
+        if self.reasoning_effort in ("low", "medium", "high"):
+            body["reasoning"] = {"effort": self.reasoning_effort}
         for attempt in range(3):
             self._last_call = time.time()
             try:
