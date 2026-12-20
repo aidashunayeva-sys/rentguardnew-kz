@@ -86,7 +86,10 @@ class ChatAPI:
         return resp
 
     def _cache_path(self, system: str, user: str) -> Path:
-        key = hashlib.sha256(json.dumps([self.model, system, user]).encode()).hexdigest()[:32]
+        # The reasoning setting changes the answer, so it is part of the key. When it is not set we keep
+        # the old key, so answers cached before this setting existed stay valid.
+        parts = [self.model, system, user] + ([self.reasoning_effort] if self.reasoning_effort else [])
+        key = hashlib.sha256(json.dumps(parts).encode()).hexdigest()[:32]
         return CACHE_DIR / f"{key}.json"
 
     def complete(self, system: str, user: str) -> str:

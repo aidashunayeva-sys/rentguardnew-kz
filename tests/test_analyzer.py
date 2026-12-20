@@ -192,3 +192,13 @@ def test_reasoning_effort_is_sent_only_when_set(monkeypatch):
     monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "")
     ChatAPI(model="m", api_key="k", use_cache=False, min_interval_s=0).complete("s", "u")
     assert sent[0]["reasoning"] == {"effort": "low"} and "reasoning" not in sent[1]
+
+
+def test_cache_key_depends_on_reasoning_effort(monkeypatch):
+    from rentguard.llm import ChatAPI
+
+    monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "")
+    a = ChatAPI(model="m", api_key="k")._cache_path("s", "u")
+    monkeypatch.setenv("RENTGUARD_REASONING_EFFORT", "low")
+    b = ChatAPI(model="m", api_key="k")._cache_path("s", "u")
+    assert a != b
