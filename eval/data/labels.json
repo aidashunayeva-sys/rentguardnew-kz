@@ -1,0 +1,1553 @@
+{
+ "c01": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "tenant_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "10": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c02": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_increase_monthly",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "access_normal",
+   "risky": false,
+   "category": "landlord_entry",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "no_liability_defects",
+   "risky": true,
+   "category": "defects",
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  "8": {
+   "variant": "guest_fine",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "9": {
+   "variant": "evict_without_notice",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401",
+    "558"
+   ]
+  },
+  "10": {
+   "variant": "tenant_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "perfect_return",
+   "risky": true,
+   "category": "return_condition",
+   "gold_articles": [
+    "561"
+   ]
+  },
+  "12": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c03": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "penalty_excessive",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  "9": {
+   "variant": "evict_without_notice",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401",
+    "558"
+   ]
+  },
+  "10": {
+   "variant": "no_tenant_termination",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  "11": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "12": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "waive_court",
+   "risky": true,
+   "category": "other",
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  "15": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c04": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "tenant_all_repairs",
+   "risky": true,
+   "category": "repairs",
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  "8": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "penalty_excessive",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  "10": {
+   "variant": "no_tenant_termination",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  "11": {
+   "variant": "perfect_return",
+   "risky": true,
+   "category": "return_condition",
+   "gold_articles": [
+    "561"
+   ]
+  },
+  "12": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c05": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_nonrefundable",
+   "risky": true,
+   "category": "deposit",
+   "gold_articles": [
+    "338-6",
+    "338-5",
+    "389",
+    "8"
+   ]
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "guest_fine",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "10": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "tenant_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "13": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "waive_court",
+   "risky": true,
+   "category": "other",
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  "16": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c06": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_increase_monthly",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "access_normal",
+   "risky": false,
+   "category": "landlord_entry",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "tenant_all_repairs",
+   "risky": true,
+   "category": "repairs",
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  "9": {
+   "variant": "no_liability_defects",
+   "risky": true,
+   "category": "defects",
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  "10": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "perfect_return",
+   "risky": true,
+   "category": "return_condition",
+   "gold_articles": [
+    "561"
+   ]
+  },
+  "12": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "waive_court",
+   "risky": true,
+   "category": "other",
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  "16": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c07": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_forfeit_early",
+   "risky": true,
+   "category": "deposit",
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "6": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "10": {
+   "variant": "no_tenant_termination",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  "11": {
+   "variant": "return_normal",
+   "risky": false,
+   "category": "return_condition",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "16": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c08": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_forfeit_early",
+   "risky": true,
+   "category": "deposit",
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "landlord_entry",
+   "risky": true,
+   "category": "landlord_entry",
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  "8": {
+   "variant": "tenant_all_repairs",
+   "risky": true,
+   "category": "repairs",
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  "9": {
+   "variant": "no_liability_defects",
+   "risky": true,
+   "category": "defects",
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  "10": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "perfect_return",
+   "risky": true,
+   "category": "return_condition",
+   "gold_articles": [
+    "561"
+   ]
+  },
+  "13": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "14": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "16": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "17": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "18": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c09": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "rent_increase_monthly",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "access_normal",
+   "risky": false,
+   "category": "landlord_entry",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "10": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "no_tenant_termination",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  "12": {
+   "variant": "return_normal",
+   "risky": false,
+   "category": "return_condition",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "16": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "17": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c10": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_increase_unilateral",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273",
+    "401"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "tenant_all_repairs",
+   "risky": true,
+   "category": "repairs",
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  "8": {
+   "variant": "no_liability_defects",
+   "risky": true,
+   "category": "defects",
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  "9": {
+   "variant": "guest_fine",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "10": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "tenant_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "16": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c11": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "rent_increase_unilateral",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273",
+    "401"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "landlord_entry",
+   "risky": true,
+   "category": "landlord_entry",
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  "7": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "no_tenant_termination",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  "10": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "11": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c12": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "rent_increase_monthly",
+   "risky": true,
+   "category": "rent_increase",
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  "5": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "landlord_entry",
+   "risky": true,
+   "category": "landlord_entry",
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  "7": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "guest_fine",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "9": {
+   "variant": "landlord_termination_normal",
+   "risky": false,
+   "category": "termination",
+   "gold_articles": []
+  },
+  "10": {
+   "variant": "perfect_return",
+   "risky": true,
+   "category": "return_condition",
+   "gold_articles": [
+    "561"
+   ]
+  },
+  "11": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c13": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "deposit_forfeit_early",
+   "risky": true,
+   "category": "deposit",
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  "5": {
+   "variant": "access_normal",
+   "risky": false,
+   "category": "landlord_entry",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "8": {
+   "variant": "return_normal",
+   "risky": false,
+   "category": "return_condition",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "10": {
+   "variant": "sublet",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "waive_court",
+   "risky": true,
+   "category": "other",
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  "12": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c14": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "payment_normal",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "4": {
+   "variant": "rent_change_normal",
+   "risky": false,
+   "category": "rent_increase",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "deposit_nonrefundable",
+   "risky": true,
+   "category": "deposit",
+   "gold_articles": [
+    "338-6",
+    "338-5",
+    "389",
+    "8"
+   ]
+  },
+  "6": {
+   "variant": "utilities",
+   "risky": false,
+   "category": "payment",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "landlord_entry",
+   "risky": true,
+   "category": "landlord_entry",
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  "8": {
+   "variant": "defects_normal",
+   "risky": false,
+   "category": "defects",
+   "gold_articles": []
+  },
+  "9": {
+   "variant": "penalty_normal",
+   "risky": false,
+   "category": "penalty",
+   "gold_articles": []
+  },
+  "10": {
+   "variant": "evict_without_notice",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401",
+    "558"
+   ]
+  },
+  "11": {
+   "variant": "improvements_no_comp",
+   "risky": true,
+   "category": "improvements",
+   "gold_articles": [
+    "555"
+   ]
+  },
+  "12": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ },
+ "c15": {
+  "1": {
+   "variant": "subject",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "2": {
+   "variant": "term",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "3": {
+   "variant": "prepay_six_months",
+   "risky": true,
+   "category": "payment",
+   "gold_articles": [
+    "546"
+   ]
+  },
+  "4": {
+   "variant": "deposit_normal",
+   "risky": false,
+   "category": "deposit",
+   "gold_articles": []
+  },
+  "5": {
+   "variant": "access_normal",
+   "risky": false,
+   "category": "landlord_entry",
+   "gold_articles": []
+  },
+  "6": {
+   "variant": "repairs_normal",
+   "risky": false,
+   "category": "repairs",
+   "gold_articles": []
+  },
+  "7": {
+   "variant": "no_liability_defects",
+   "risky": true,
+   "category": "defects",
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  "8": {
+   "variant": "penalty_excessive",
+   "risky": true,
+   "category": "penalty",
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  "9": {
+   "variant": "evict_without_notice",
+   "risky": true,
+   "category": "termination",
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401",
+    "558"
+   ]
+  },
+  "10": {
+   "variant": "return_normal",
+   "risky": false,
+   "category": "return_condition",
+   "gold_articles": []
+  },
+  "11": {
+   "variant": "improvements_normal",
+   "risky": false,
+   "category": "improvements",
+   "gold_articles": []
+  },
+  "12": {
+   "variant": "rules",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "13": {
+   "variant": "damage_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "14": {
+   "variant": "disputes_normal",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  },
+  "15": {
+   "variant": "copies",
+   "risky": false,
+   "category": "other",
+   "gold_articles": []
+  }
+ }
+}
