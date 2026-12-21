@@ -152,3 +152,37 @@ Why we did not switch to the free tools:
 - We worked under time pressure and did not want to spend it on setting up and learning a second tool.
 What we lost: we cannot compare the paid and the free agent from our own experience, which was one of our goals.
 This is a change from the proposal, so we record it here (course rule: "record the switch in DECISIONS.md").
+
+## 23. Full evaluation: which free model worked (Aruzhan, 21 Dec)
+I ran `python -m eval.run_eval full` on my laptop on 21 Dec, during the day. Free models failed one after another:
+- `z-ai/glm-5.3:free` (the model Aida used for the sample contract): error 429 "temporarily rate-limited
+  upstream" twice. The second time it waited about 15 minutes and produced no answer at all.
+- `nvidia/nemotron-3-ultra-550b-a55b:free`: error 400 "DEGRADED function cannot be invoked" (provider outage).
+- `prime-intellect/intellect-4:free`: error 429, rate-limited upstream.
+- `nvidia/nemotron-3.5-lightning:free`: worked, about 2 minutes per contract, with
+  `RENTGUARD_REASONING_EFFORT=low`. All numbers below come from this model.
+
+During the run my Wi-Fi dropped twice (ConnectionResetError, then "Failed to resolve openrouter.ai").
+The run continued from the cache after each retry, so no answer was lost.
+
+Both modes were run with the same model and the same setting, so the comparison is fair. It is a different and
+smaller model (30B, 3B active) than GLM-5.3, so these numbers cannot be compared directly with Aida's
+sample-contract result.
+
+Results on 15 contracts (218 clauses, 62 risky), after the label fix in 21:
+
+| Mode | Precision | Recall | F1 | Citation accuracy | Out-of-corpus citations |
+|---|---|---|---|---|---|
+| RAG | 0.833 | 0.968 | 0.896 | 0.933 | 0 |
+| baseline | 0.925 | 1.0 | 0.961 | 0.048 | 27 |
+
+Both modes find almost all risky clauses, and the baseline even has fewer false alarms. The difference is the
+law: with RAG almost every explanation cites a correct article and nothing outside our corpus; without RAG
+the model cites wrong articles. So retrieval does not help to find risky clauses, it makes the explanation
+legally correct. An out-of-corpus citation is not always invented: it may be a real article we did not include.
+
+Setup problems on my computer: `python` opened the Microsoft Store stub, and `py` started Python 3.14 while
+pip had installed the packages into Python 3.15, so I ran everything with the full path to Python 3.15. My API
+key has a 7-day expiry and a $1 credit limit.
+
+Lesson: free models are the least reliable part of the project. For the defense we keep the cached answers
