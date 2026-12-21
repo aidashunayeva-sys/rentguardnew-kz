@@ -106,21 +106,21 @@ Test: `test_long_contract_keeps_best_article_of_every_clause`.
 Every answer was cached, including broken ones, so rerunning a contract after a bad answer returned the same
 broken answer forever. Now an answer without "{" is not written to `.cache/llm/`.
 
-## 17. Synthetic evaluation contracts (Aruzhan, 19 Dec)
+## 17. Synthetic evaluation contracts (Aruzhan, 21 Dec)
 We could not collect 15 real lease contracts without personal data in time. `eval/build_dataset.py` builds
 15 contracts (218 clauses, 62 risky) from a bank of clauses written in the style of Almaty lease templates,
 with a fixed random seed, so the dataset is reproducible. Contract c01 has no risky clauses: it is a control
 that shows whether the model flags normal clauses. Risk: the same agent wrote the clauses and the labels, so
 the labels had to be checked by a person (see 21).
 
-## 18. Metrics: recall matters more than precision (Aruzhan, 20 Dec)
+## 18. Metrics: recall matters more than precision (Aruzhan, 21 Dec)
 A clause is "flagged" if the model gives it high or medium risk. Precision = flagged clauses that are really
 risky; recall = risky clauses that were flagged. For a student a missed unfair clause costs more than one
 extra warning, so we look at recall first. Citation accuracy = among correctly flagged clauses, the share that
 cite at least one gold article. Out-of-corpus citations show articles the model invented or took from outside
 our corpus.
 
-## 19. Streamlit for the interface (Aruzhan, 20 Dec)
+## 19. Streamlit for the interface (Aruzhan, 21 Dec)
 A Python-only web page: no separate frontend, runs locally with `streamlit run app.py`, which is enough for the
 course ("a locally runnable product"). Risky clauses are shown as coloured cards; the cited article opens with
 its full text, so the user can check the law herself.
@@ -139,3 +139,16 @@ I then checked the gold articles against the Civil Code on adilet.zan.kz. Art. 5
 indefinite term) was a gold article for "eviction without notice" in c02/9, c03/9, c14/10 and c15/9. It does not
 fit this clause, and the README already says so. I removed 558 from the gold articles. This lowers citation
 accuracy for any run that cited 558: the earlier number was inflated.
+
+## 22. Tools: only Claude, not OpenCode or Copilot Free (group, 21 Dec)
+The proposal planned Claude Code (paid) for the hard parts and OpenCode with free OpenRouter models plus GitHub
+Copilot Free for routine edits, tests and docs. In practice we used only Claude for all parts of the project:
+code, tests, evaluation, interface and documentation. Each of us worked in her own Claude chat connected to our
+GitHub repository.
+Why we did not switch to the free tools:
+- The free OpenRouter models were the bottleneck already for our product (decisions 9-11): `gemma-4-31b-it:free`
+  answered 429, `glm-5.3:free` needed minutes per request. OpenCode on the same free models, with 50 requests a
+  day, would have been slower and would have used the requests we needed for the evaluation (30 requests).
+- We worked under time pressure and did not want to spend it on setting up and learning a second tool.
+What we lost: we cannot compare the paid and the free agent from our own experience, which was one of our goals.
+This is a change from the proposal, so we record it here (course rule: "record the switch in DECISIONS.md").
