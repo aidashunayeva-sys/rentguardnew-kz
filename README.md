@@ -70,6 +70,9 @@ pytest
 ```
 Tests use a fake LLM and need no key and no network.
 
+## Demo video
+Backup demo (2–3 min): [watch on YouTube](https://youtu.be/FNgCG5whRRg)
+
 ## Evaluation
 ### Full evaluation: 15 labelled contracts (21 Dec 2026, run by Aruzhan)
 `python -m eval.run_eval full`. 15 synthetic contracts, 218 clauses, 62 labelled risky.
