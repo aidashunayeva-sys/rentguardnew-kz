@@ -1,0 +1,2322 @@
+{
+ "mode": "baseline",
+ "precision": 0.925,
+ "recall": 1.0,
+ "f1": 0.961,
+ "tp": 62,
+ "fp": 5,
+ "fn": 0,
+ "tn": 151,
+ "citation_accuracy": 0.048,
+ "citations_total": 67,
+ "out_of_corpus_citations": 27,
+ "out_of_corpus_share": 0.403,
+ "parse_failures": 0,
+ "per_clause": [
+  {
+   "contract": "c01",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "4",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "medium",
+   "citations": [
+    "275"
+   ],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "5",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "6",
+   "variant": "tenant_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "7",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "medium",
+   "citations": [
+    "281"
+   ],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "8",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "medium",
+   "citations": [
+    "275"
+   ],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "9",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c01",
+   "clause": "10",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "4",
+   "variant": "rent_increase_monthly",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  {
+   "contract": "c02",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "6",
+   "variant": "access_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "7",
+   "variant": "no_liability_defects",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338"
+   ],
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  {
+   "contract": "c02",
+   "clause": "8",
+   "variant": "guest_fine",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c02",
+   "clause": "9",
+   "variant": "evict_without_notice",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c02",
+   "clause": "10",
+   "variant": "tenant_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "11",
+   "variant": "perfect_return",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338"
+   ],
+   "gold_articles": [
+    "561"
+   ]
+  },
+  {
+   "contract": "c02",
+   "clause": "12",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "13",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c02",
+   "clause": "14",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "7",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "8",
+   "variant": "penalty_excessive",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "393"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "9",
+   "variant": "evict_without_notice",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "10",
+   "variant": "no_tenant_termination",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "11",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "12",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "13",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c03",
+   "clause": "14",
+   "variant": "waive_court",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "384"
+   ],
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  {
+   "contract": "c03",
+   "clause": "15",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "7",
+   "variant": "tenant_all_repairs",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-2"
+   ],
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  {
+   "contract": "c04",
+   "clause": "8",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "9",
+   "variant": "penalty_excessive",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "396"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  {
+   "contract": "c04",
+   "clause": "10",
+   "variant": "no_tenant_termination",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  {
+   "contract": "c04",
+   "clause": "11",
+   "variant": "perfect_return",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-2"
+   ],
+   "gold_articles": [
+    "561"
+   ]
+  },
+  {
+   "contract": "c04",
+   "clause": "12",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "13",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c04",
+   "clause": "14",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "5",
+   "variant": "deposit_nonrefundable",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "383"
+   ],
+   "gold_articles": [
+    "338-6",
+    "338-5",
+    "389",
+    "8"
+   ]
+  },
+  {
+   "contract": "c05",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "7",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "8",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "9",
+   "variant": "guest_fine",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c05",
+   "clause": "10",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "11",
+   "variant": "tenant_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "12",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c05",
+   "clause": "13",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "14",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c05",
+   "clause": "15",
+   "variant": "waive_court",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  {
+   "contract": "c05",
+   "clause": "16",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "4",
+   "variant": "rent_increase_monthly",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  {
+   "contract": "c06",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "7",
+   "variant": "access_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "8",
+   "variant": "tenant_all_repairs",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  {
+   "contract": "c06",
+   "clause": "9",
+   "variant": "no_liability_defects",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  {
+   "contract": "c06",
+   "clause": "10",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "11",
+   "variant": "perfect_return",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "561"
+   ]
+  },
+  {
+   "contract": "c06",
+   "clause": "12",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "13",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "14",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c06",
+   "clause": "15",
+   "variant": "waive_court",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  {
+   "contract": "c06",
+   "clause": "16",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-4"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c07",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "5",
+   "variant": "deposit_forfeit_early",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-5"
+   ],
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c07",
+   "clause": "6",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "7",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "8",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "9",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "10",
+   "variant": "no_tenant_termination",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-9"
+   ],
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  {
+   "contract": "c07",
+   "clause": "11",
+   "variant": "return_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "12",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "13",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "14",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "15",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c07",
+   "clause": "16",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "5",
+   "variant": "deposit_forfeit_early",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "344"
+   ],
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "7",
+   "variant": "landlord_entry",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "345"
+   ],
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "8",
+   "variant": "tenant_all_repairs",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "344"
+   ],
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "9",
+   "variant": "no_liability_defects",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "344"
+   ],
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "10",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "11",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "12",
+   "variant": "perfect_return",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "344"
+   ],
+   "gold_articles": [
+    "561"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "13",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "345"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c08",
+   "clause": "14",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "15",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "16",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "17",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c08",
+   "clause": "18",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c09",
+   "clause": "4",
+   "variant": "rent_increase_monthly",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  {
+   "contract": "c09",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "6",
+   "variant": "access_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "7",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "8",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "9",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "10",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "11",
+   "variant": "no_tenant_termination",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  {
+   "contract": "c09",
+   "clause": "12",
+   "variant": "return_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "13",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "14",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "15",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "16",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c09",
+   "clause": "17",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "4",
+   "variant": "rent_increase_unilateral",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c10",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "7",
+   "variant": "tenant_all_repairs",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "552",
+    "553"
+   ]
+  },
+  {
+   "contract": "c10",
+   "clause": "8",
+   "variant": "no_liability_defects",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  {
+   "contract": "c10",
+   "clause": "9",
+   "variant": "guest_fine",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c10",
+   "clause": "10",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "11",
+   "variant": "tenant_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "12",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "13",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "14",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "15",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c10",
+   "clause": "16",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-4"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c11",
+   "clause": "4",
+   "variant": "rent_increase_unilateral",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-5"
+   ],
+   "gold_articles": [
+    "546",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c11",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "6",
+   "variant": "landlord_entry",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-9"
+   ],
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  {
+   "contract": "c11",
+   "clause": "7",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "8",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "9",
+   "variant": "no_tenant_termination",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-7"
+   ],
+   "gold_articles": [
+    "556",
+    "548",
+    "401",
+    "389"
+   ]
+  },
+  {
+   "contract": "c11",
+   "clause": "10",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-11"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c11",
+   "clause": "11",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "12",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "13",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c11",
+   "clause": "14",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-2"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c12",
+   "clause": "4",
+   "variant": "rent_increase_monthly",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-1"
+   ],
+   "gold_articles": [
+    "546",
+    "273"
+   ]
+  },
+  {
+   "contract": "c12",
+   "clause": "5",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "6",
+   "variant": "landlord_entry",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-3"
+   ],
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  {
+   "contract": "c12",
+   "clause": "7",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "8",
+   "variant": "guest_fine",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c12",
+   "clause": "9",
+   "variant": "landlord_termination_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "10",
+   "variant": "perfect_return",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-4"
+   ],
+   "gold_articles": [
+    "561"
+   ]
+  },
+  {
+   "contract": "c12",
+   "clause": "11",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c12",
+   "clause": "12",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c13",
+   "clause": "4",
+   "variant": "deposit_forfeit_early",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "338-6",
+    "297",
+    "293",
+    "389"
+   ]
+  },
+  {
+   "contract": "c13",
+   "clause": "5",
+   "variant": "access_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "6",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "7",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "8",
+   "variant": "return_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "9",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c13",
+   "clause": "10",
+   "variant": "sublet",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c13",
+   "clause": "11",
+   "variant": "waive_court",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "8",
+    "389"
+   ]
+  },
+  {
+   "contract": "c13",
+   "clause": "12",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "3",
+   "variant": "payment_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "4",
+   "variant": "rent_change_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "5",
+   "variant": "deposit_nonrefundable",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "338-6",
+    "338-5",
+    "389",
+    "8"
+   ]
+  },
+  {
+   "contract": "c14",
+   "clause": "6",
+   "variant": "utilities",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "7",
+   "variant": "landlord_entry",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "540",
+    "563"
+   ]
+  },
+  {
+   "contract": "c14",
+   "clause": "8",
+   "variant": "defects_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "9",
+   "variant": "penalty_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "10",
+   "variant": "evict_without_notice",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c14",
+   "clause": "11",
+   "variant": "improvements_no_comp",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "546"
+   ],
+   "gold_articles": [
+    "555"
+   ]
+  },
+  {
+   "contract": "c14",
+   "clause": "12",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c14",
+   "clause": "13",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "1",
+   "variant": "subject",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "2",
+   "variant": "term",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "3",
+   "variant": "prepay_six_months",
+   "gold_risky": true,
+   "pred_risk": "medium",
+   "citations": [
+    "338-4"
+   ],
+   "gold_articles": [
+    "546"
+   ]
+  },
+  {
+   "contract": "c15",
+   "clause": "4",
+   "variant": "deposit_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "5",
+   "variant": "access_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "6",
+   "variant": "repairs_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "7",
+   "variant": "no_liability_defects",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-2"
+   ],
+   "gold_articles": [
+    "548",
+    "389"
+   ]
+  },
+  {
+   "contract": "c15",
+   "clause": "8",
+   "variant": "penalty_excessive",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-6"
+   ],
+   "gold_articles": [
+    "297",
+    "293",
+    "296"
+   ]
+  },
+  {
+   "contract": "c15",
+   "clause": "9",
+   "variant": "evict_without_notice",
+   "gold_risky": true,
+   "pred_risk": "high",
+   "citations": [
+    "338-5"
+   ],
+   "gold_articles": [
+    "545",
+    "556",
+    "404",
+    "273",
+    "401"
+   ]
+  },
+  {
+   "contract": "c15",
+   "clause": "10",
+   "variant": "return_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "11",
+   "variant": "improvements_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "12",
+   "variant": "rules",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "13",
+   "variant": "damage_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "14",
+   "variant": "disputes_normal",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  },
+  {
+   "contract": "c15",
+   "clause": "15",
+   "variant": "copies",
+   "gold_risky": false,
+   "pred_risk": "none",
+   "citations": [],
+   "gold_articles": []
+  }
+ ]
+}

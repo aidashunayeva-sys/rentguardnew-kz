@@ -2,8 +2,8 @@
  "plain_bm25": {
   "query_expansion": false,
   "risky_clauses": 62,
-  "hit@1": 0.565,
-  "hit@3": 0.661,
+  "hit@1": 0.532,
+  "hit@3": 0.629,
   "hit@5": 0.742,
   "misses_at_3": [
    {
@@ -17,6 +17,23 @@
      "558",
      "545",
      "557"
+    ]
+   },
+   {
+    "contract": "c03",
+    "clause": "9",
+    "variant": "evict_without_notice",
+    "gold": [
+     "545",
+     "556",
+     "404",
+     "273",
+     "401"
+    ],
+    "retrieved_top3": [
+     "561",
+     "558",
+     "546"
     ]
    },
    {
@@ -304,13 +321,30 @@
      "552",
      "548"
     ]
+   },
+   {
+    "contract": "c15",
+    "clause": "9",
+    "variant": "evict_without_notice",
+    "gold": [
+     "545",
+     "556",
+     "404",
+     "273",
+     "401"
+    ],
+    "retrieved_top3": [
+     "561",
+     "558",
+     "546"
+    ]
    }
   ]
  },
  "with_expansion": {
   "query_expansion": true,
   "risky_clauses": 62,
-  "hit@1": 0.839,
+  "hit@1": 0.806,
   "hit@3": 1.0,
   "hit@5": 1.0,
   "misses_at_3": []
