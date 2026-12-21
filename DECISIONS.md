@@ -105,3 +105,12 @@ Test: `test_long_contract_keeps_best_article_of_every_clause`.
 ## 16. Answers that are not JSON are not cached (Aida, 21 Dec)
 Every answer was cached, including broken ones, so rerunning a contract after a bad answer returned the same
 broken answer forever. Now an answer without "{" is not written to `.cache/llm/`.
+
+## Label review (Aruzhan)
+I independently labelled contracts c01, c06 and c07 (42 clauses) and compared my labels with labels.json:
+risky/normal matched in all 42 clauses. Borderline cases: c06 clause 5 (security payment with no deadline for
+its return) and c07 clause 8 (small fixed fine); I kept both as normal.
+I then checked the gold articles against the Civil Code on adilet.zan.kz. Art. 558 (renewal of the lease for an
+indefinite term) was a gold article for "eviction without notice" in c02/9, c03/9, c14/10 and c15/9. It does not
+fit this clause, and the README already says so. I removed 558 from the gold articles. This lowers citation
+accuracy for any run that cited 558: the earlier number was inflated.
