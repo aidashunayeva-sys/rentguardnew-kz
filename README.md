@@ -70,6 +70,17 @@ outside the corpus; without it only 5% do, and 27 citations are outside our corp
 to *find* risky clauses, it makes the *explanation* legally correct. A citation outside the corpus is not always
 invented: it may be a real article we did not include. The dataset is synthetic and labelled by us (DECISIONS 17, 21).
 
+Limits of these numbers:
+- The 15 contracts are built by `eval/build_dataset.py` from a bank of clause texts, so clauses repeat:
+  218 clauses but only 84 different texts; 62 risky clauses but only 30 different texts (15 kinds of risky term).
+  The real sample is smaller than "62 risky clauses" suggests.
+- The query expansion in `retriever.py` and the clause bank were written at the same time, so retrieval
+  hit@3 = 1.0 is optimistic; on real contracts it will be lower (DECISIONS 2).
+- Citation accuracy counts a citation as correct only if it is one of our gold articles from the corpus. The
+  baseline never sees the corpus, so a real but different article also counts as wrong.
+- The evaluation used `nvidia/nemotron-3.5-lightning:free`; the sample contract below used `z-ai/glm-5.3:free`.
+  Results of different free models are not directly comparable.
+
 ### First result: one sample contract (21 Dec 2026)
 `examples/sample_lease.txt`, 12 clauses, 8 of them risky (written by us). Model `z-ai/glm-5.3:free`,
 `RENTGUARD_REASONING_EFFORT=low`, the same model and settings in both modes. Full outputs: `examples/results/`.
