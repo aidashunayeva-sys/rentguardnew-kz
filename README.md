@@ -45,7 +45,24 @@ python -m rentguard examples/sample_lease.txt --lang ru    # explanations in Rus
 python -m rentguard examples/sample_lease.txt --mode baseline
 python -m rentguard examples/sample_lease.txt --json       # full report as JSON
 ```
+Web interface (opens http://localhost:8501 in the browser; stop with Ctrl+C):
+```bash
+streamlit run app.py
+```
+Evaluation (see below):
+```bash
+python -m eval.run_eval retrieval    # retrieval only, no LLM, no key needed
+python -m eval.run_eval full         # RAG vs baseline on 15 contracts: 30 LLM requests
+```
 Answers are cached in `.cache/llm/`, so running the same contract again costs no request.
+Tip for free models: set `RENTGUARD_REASONING_EFFORT=low` in `.env` (see `.env.example`), otherwise reasoning
+models can take minutes per contract.
+
+## Scope
+- MVP (done): paste or upload a contract as text, split into clauses, flag risky clauses with an explanation and
+  a Civil Code reference; command line and web page.
+- Stretch goal "PDF upload": not done (text and .txt only).
+- Stretch goal "Kazakh output": available as a beta option (`--lang kk`), not evaluated.
 
 ## Tests
 ```bash
