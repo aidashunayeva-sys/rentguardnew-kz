@@ -54,7 +54,21 @@ pytest
 Tests use a fake LLM and need no key and no network.
 
 ## Evaluation
-_To be completed: `python -m eval.run_eval`, dataset of 15 labelled contracts, results table (RAG vs baseline)._
+### Full evaluation: 15 labelled contracts (21 Dec 2026, run by Aruzhan)
+`python -m eval.run_eval full`. 15 synthetic contracts, 218 clauses, 62 labelled risky.
+Model `nvidia/nemotron-3.5-lightning:free`, `RENTGUARD_REASONING_EFFORT=low`, the same model and settings in both modes.
+Full outputs: `eval/results/`.
+
+| Mode | Precision | Recall | F1 | Citation accuracy | Citations outside our corpus |
+|---|---|---|---|---|---|
+| RAG | 0.833 | 0.968 | 0.896 | **0.933** | **0** |
+| Baseline (no legal context) | 0.925 | 1.0 | 0.961 | **0.048** | **27** |
+
+What it shows: both modes find almost all risky clauses; the baseline even has fewer false alarms. The
+difference is the law: with retrieval 93% of correctly flagged clauses cite a correct article and no citation is
+outside the corpus; without it only 5% do, and 27 citations are outside our corpus. So retrieval does not help
+to *find* risky clauses, it makes the *explanation* legally correct. A citation outside the corpus is not always
+invented: it may be a real article we did not include. The dataset is synthetic and labelled by us (DECISIONS 17, 21).
 
 ### First result: one sample contract (21 Dec 2026)
 `examples/sample_lease.txt`, 12 clauses, 8 of them risky (written by us). Model `z-ai/glm-5.3:free`,
