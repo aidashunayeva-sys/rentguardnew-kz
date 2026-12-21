@@ -106,7 +106,32 @@ Test: `test_long_contract_keeps_best_article_of_every_clause`.
 Every answer was cached, including broken ones, so rerunning a contract after a bad answer returned the same
 broken answer forever. Now an answer without "{" is not written to `.cache/llm/`.
 
-## Label review (Aruzhan)
+## 17. Synthetic evaluation contracts (Aruzhan, 19 Dec)
+We could not collect 15 real lease contracts without personal data in time. `eval/build_dataset.py` builds
+15 contracts (218 clauses, 62 risky) from a bank of clauses written in the style of Almaty lease templates,
+with a fixed random seed, so the dataset is reproducible. Contract c01 has no risky clauses: it is a control
+that shows whether the model flags normal clauses. Risk: the same agent wrote the clauses and the labels, so
+the labels had to be checked by a person (see 21).
+
+## 18. Metrics: recall matters more than precision (Aruzhan, 20 Dec)
+A clause is "flagged" if the model gives it high or medium risk. Precision = flagged clauses that are really
+risky; recall = risky clauses that were flagged. For a student a missed unfair clause costs more than one
+extra warning, so we look at recall first. Citation accuracy = among correctly flagged clauses, the share that
+cite at least one gold article. Out-of-corpus citations show articles the model invented or took from outside
+our corpus.
+
+## 19. Streamlit for the interface (Aruzhan, 20 Dec)
+A Python-only web page: no separate frontend, runs locally with `streamlit run app.py`, which is enough for the
+course ("a locally runnable product"). Risky clauses are shown as coloured cards; the cited article opens with
+its full text, so the user can check the law herself.
+
+## 20. My files adapted to the new analyzer (Aruzhan, 21 Dec)
+Aida rewrote `analyzer.py` in her session. My first version of `app.py` and `run_eval.py` called it with
+`language=` and imported a `report.py` that no longer existed. The agent found this by running my files
+together with her code and changed them to `lang=` and `report.disclaimer` before I uploaded them.
+Lesson: when two people use two agents on one codebase, they must agree on the interfaces first.
+
+## 21. Label review (Aruzhan, 21 Dec)
 I independently labelled contracts c01, c06 and c07 (42 clauses) and compared my labels with labels.json:
 risky/normal matched in all 42 clauses. Borderline cases: c06 clause 5 (security payment with no deadline for
 its return) and c07 clause 8 (small fixed fine); I kept both as normal.
