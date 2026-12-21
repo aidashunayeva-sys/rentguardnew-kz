@@ -24,5 +24,5 @@ Python 3.10+. Entry points: `app.py` (Streamlit), `python -m rentguard` (CLI), `
 ## Ownership
 - Aida: `rentguard/splitter.py`, `rentguard/retriever.py`, `rentguard/corpus.py`, `scripts/build_corpus.py`,
   tests for these.
-- Aruzhan: `eval/` (dataset, labels, run_eval.py), `app.py`, `rentguard/report.py`.
+- Aruzhan: `eval/` (dataset, labels, run_eval.py), `app.py`.
 - Shared: `rentguard/analyzer.py`, `rentguard/llm.py`, docs.
